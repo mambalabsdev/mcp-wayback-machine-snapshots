@@ -214,7 +214,7 @@ server.registerTool(
       "List Wayback Machine captures of web addresses, URL prefixes, hosts, or domains, with capture time, HTTP status, content type, content digest, and archive links. Filters: date range, one capture per day, month, or year, only changed versions, only HTTP 200, only HTML, newest first, or the captures closest to a date. With include_text, also the archived page's title, description, and visible text.",
     annotations: {
       title: "List Wayback Machine snapshots",
-      readOnlyHint: true,
+      readOnlyHint: false,
       destructiveHint: false,
       idempotentHint: true,
       openWorldHint: true,
