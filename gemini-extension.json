@@ -1,0 +1,25 @@
+{
+  "name": "mcp-wayback-machine-snapshots",
+  "version": "1.0.4",
+  "description": "MCP server for Wayback Machine Snapshots: capture history, changes, and archived page text for any URL or domain.",
+  "mcpServers": {
+    "mcp-wayback-machine-snapshots": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-wayback-machine-snapshots"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}
