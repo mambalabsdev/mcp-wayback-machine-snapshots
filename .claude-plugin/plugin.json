@@ -1,0 +1,51 @@
+{
+  "name": "mamba-wayback-machine-snapshots",
+  "displayName": "Wayback Machine Snapshots",
+  "version": "1.0.4",
+  "description": "MCP server for Wayback Machine Snapshots: capture history, changes, and archived page text for any URL or domain.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/wayback-machine-snapshots",
+  "repository": "https://github.com/mambalabsdev/mcp-wayback-machine-snapshots",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "wayback-machine",
+    "internet-archive",
+    "web-archive",
+    "snapshots",
+    "website-history",
+    "cdx",
+    "scraper",
+    "apify",
+    "mcp"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/wayback-machine-snapshots",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-wayback-machine-snapshots/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-wayback-machine-snapshots": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-wayback-machine-snapshots@1.0.4"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}

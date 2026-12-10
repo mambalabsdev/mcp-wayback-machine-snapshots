@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-wayback-machine-snapshots"
+        "@mambalabsdev/mcp-wayback-machine-snapshots@1.0.4"
       ],
       "env": {
         "APIFY_TOKEN": "your-apify-token"
