@@ -88,7 +88,7 @@ Every buyer facing input of the actor. Omitted inputs take the actor's own defau
 | `only_html` | boolean | no | yes: keep only text/html captures, which drops images, scripts, and files on prefix, host, and domain searches. no (default): every type. |
 | `newest_first` | boolean | no | yes: return the newest captures first, in one index request. no (default): oldest first. |
 | `max_snapshots_per_url` | number | no | Captures to return for each address or domain, 1 to 10,000. Default 100, or 1 with Closest to date. |
-| `include_text` | boolean | no | yes: also read each HTML capture's archived page for its title, description, visible text, and word count, billed as a snapshot with text. Captures that are not HTML 200 pages are billed as a plain snapshot. no (default): index rows only. |
+| `include_text` | boolean | no | yes: also read each HTML capture's archived page for its title, description, visible text, word count, and words added and removed since the previous capture of the same page, billed as a snapshot with text. Captures that are not HTML 200 pages are billed as a plain snapshot. no (default): index rows only. |
 | `text_max_chars` | number | no | With Read page text: characters of page text to keep per capture, 200 to 50,000. Default 5,000. |
 | `max_charge_usd` | number | no | Optional. The run stops before a charge that would pass this amount. Summary rows are always returned. |
 

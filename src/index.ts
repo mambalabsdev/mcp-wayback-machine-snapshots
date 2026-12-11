@@ -230,7 +230,7 @@ server.registerTool(
       only_html: z.boolean().optional().describe("yes: keep only text/html captures, which drops images, scripts, and files on prefix, host, and domain searches. no (default): every type."),
       newest_first: z.boolean().optional().describe("yes: return the newest captures first, in one index request. no (default): oldest first."),
       max_snapshots_per_url: z.number().optional().describe("Captures to return for each address or domain, 1 to 10,000. Default 100, or 1 with Closest to date."),
-      include_text: z.boolean().optional().describe("yes: also read each HTML capture's archived page for its title, description, visible text, and word count, billed as a snapshot with text. Captures that are not HTML 200 pages are billed as a plain snapshot. no (default): index rows only."),
+      include_text: z.boolean().optional().describe("yes: also read each HTML capture's archived page for its title, description, visible text, word count, and words added and removed since the previous capture of the same page, billed as a snapshot with text. Captures that are not HTML 200 pages are billed as a plain snapshot. no (default): index rows only."),
       text_max_chars: z.number().optional().describe("With Read page text: characters of page text to keep per capture, 200 to 50,000. Default 5,000."),
       max_charge_usd: z.number().optional().describe("Optional. The run stops before a charge that would pass this amount. Summary rows are always returned."),
     },
