@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs Wayback Machine Snapshots actor on Apify. Wayback Machine capture history as rows.
 
+![Wayback Machine Snapshots output sample](docs/screenshots/wayback-machine-snapshots.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
